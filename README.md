@@ -23,7 +23,7 @@ Our project is organized into four main repositories, each handling a specific c
 - Speech recognition and audio processing
 - Cross-platform mobile experience (iOS & Android)
 
-### 🤖 [AI Agentic System](https://github.com/MS-Rex/nexora-ai.git)
+### 🤖 AI Agentic System
 
 **Backend AI Engine & Agent Orchestration**
 
@@ -328,14 +328,7 @@ flutter run
 
 ### 2. AI Agentic System Setup
 
-```bash
-# Clone the AI system repository
-git clone https://github.com/MS-Rex/nexora-ai.git
-cd nexora-ai
-
-# [Placeholder: Installation instructions]
-# Follow setup instructions in the AI system repository
-```
+The code for this part isn't public.
 
 ### 3. Web Application Setup
 
@@ -393,7 +386,6 @@ Refer to the individual repository README files for component-specific configura
 | Component     | Repository                                                         | Description                                    |
 | ------------- | ------------------------------------------------------------------ | ---------------------------------------------- |
 | 📱 Mobile App | [nexora-app](https://github.com/MS-Rex/nexora-app.git)             | Flutter-based AI voice chat mobile application |
-| 🤖 AI System  | [nexora-ai](https://github.com/MS-Rex/nexora-ai.git)               | Backend AI engine and agent orchestration      |
 | 🌐 Web App    | [uni-chat-bot](https://github.com/nilanviduranga/uni-chat-bot.git) | Web interface and landing page                 |
 
 ## Team
@@ -408,7 +400,6 @@ _Team RexFlow - Where AI meets innovation and data fuels transformation!_
 ## Documentation
 
 - **Mobile App Documentation**: Available in [nexora-app repository](https://github.com/MS-Rex/nexora-app.git)
-- **AI System Documentation**: Available in [nexora-ai repository](https://github.com/MS-Rex/nexora-ai.git)
 - **Web App Documentation**: Available in [uni-chat-bot repository](https://github.com/nilanviduranga/uni-chat-bot.git)
 
 ## Competition Details
